@@ -1,2 +1,2 @@
-# kafka-essentials-base
-Basic knowledge of kafka product with its implementation
+# kafka-essentials-base-consumer
+Basic knowledge of kafka consumer product with its implementation
